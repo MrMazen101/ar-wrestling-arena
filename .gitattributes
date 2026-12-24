@@ -1,0 +1,13 @@
+* text=auto
+*.unity text eol=lf
+*.asset text eol=lf
+*.mat text eol=lf
+*.meta text eol=lf
+*.cubemap binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp4 binary
+*.pdf binary
+*.dat binary
+*.unitypackage binary

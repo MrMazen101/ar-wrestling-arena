@@ -1,0 +1,20 @@
+# Unity caches
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+QCAR/
+.utmp/
+AgentScripts/
+*.csproj
+*.sln
+*.slnx
+# Never upload: the APK contains the Vuforia license key
+*.apk
+*.aab
+*.keystore
+# Vuforia package: download it from developer.vuforia.com
+*.tgz

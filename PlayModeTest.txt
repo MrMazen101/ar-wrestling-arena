@@ -1,0 +1,62 @@
+PASS frames advance  [412 frames]
+PASS arena hidden before detection
+PASS scan message
+PASS controls locked while scanning
+PASS arena shown on found
+PASS live message
+PASS crowd audio playing
+PASS champion hidden at start
+PASS smoke running
+PASS sparks running
+PASS entrance sound
+PASS champion revealed
+PASS confetti running  [106]
+PASS camera flashes
+PASS crowd excited  [1.00]
+PASS bell rang
+PASS timeline length about 8 s  [8.05 s]
+PASS size + button
+PASS size - button
+PASS size limit
+PASS reset view
+PASS mute
+PASS unmute
+PASS calm lights
+PASS show lights
+PASS bell button
+PASS cheer button
+PASS tap champion opens card
+PASS close card
+PASS tap on empty corner ignored
+PASS info button
+PASS short flicker does not hide or restart
+PASS arena hidden after loss
+PASS sound stopped after loss
+PASS particles cleared
+PASS scan message returns
+PASS quick return resumes without entrance
+PASS replay restarts once
+PASS loss during entrance cancels it
+PASS no duplicated objects  [361 objects]
+PASS webcam and Vuforia stayed closed
+PASS referee walks
+PASS champion display moves
+PASS tap champion hits
+PASS champion spins on tap  [113]
+PASS card opens after spin
+PASS tap crowd hits
+PASS crowd wave rises  [0.356]
+PASS tap stage hits
+PASS fireworks run
+PASS wrestler is in the ring
+PASS ACTION starts a move
+PASS body and arms really move  [hips 0.53 to 0.88, arm 81 deg]
+PASS tap wrestler hits  [Flex then VictoryJump]
+PASS feet never sink into the ring  [0.0000 m]
+PASS tap ring hits
+PASS bell from ring tap
+PASS ropes shake  [0.0127]
+PASS referee raises arm
+INFO editor fps 484
+PASS no runtime errors during test  [0]
+DONE
