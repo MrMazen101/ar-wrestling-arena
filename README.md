@@ -2,7 +2,9 @@
 
 An augmented reality experience built with Unity and Vuforia Engine. Point the camera at a printed card, and a miniature wrestling arena comes to life on top of it.
 
-![AR Wrestling Arena](Screenshots/Falcon_Flex.png)
+![The arena appears on the printed card, the entrance plays, and the wrestler performs](docs/demo.gif)
+
+*Demo mode in Unity, with a virtual camera and card. Photo of John Cena: Miguel Discart, [CC BY-SA 2.0](ASSET_CREDITS.md), cropped with the background removed.*
 
 ## Features
 - Marker-based AR with a Vuforia image target rated 5 of 5 stars
